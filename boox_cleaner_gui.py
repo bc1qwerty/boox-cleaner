@@ -535,7 +535,7 @@ class App(ctk.CTk):
         if device and not prev:
             self._on_device_connected(device, model)
         elif not device and prev:
-            self.status_label.configure(text="기기 없음 — USB 디버깅 확인", text_color="#e74c3c")
+            self.status_label.configure(text="기기 없음. USB 디버깅 확인", text_color="#e74c3c")
             self._log("기기 연결 해제됨")
             self._current_model = ""
         elif device and prev and device != prev:
@@ -560,7 +560,7 @@ class App(ctk.CTk):
             model = get_device_model()
             self._on_device_connected(device, model)
         else:
-            self.status_label.configure(text="기기 없음 — USB 디버깅 확인", text_color="#e74c3c")
+            self.status_label.configure(text="기기 없음. USB 디버깅 확인", text_color="#e74c3c")
             self._log("기기를 찾을 수 없습니다")
 
     def _refresh_all(self):
@@ -705,7 +705,7 @@ class App(ctk.CTk):
                 self.after(0, self._log, f"  [OK] {name} ({pkg})")
                 success += 1
             else:
-                self.after(0, self._log, f"  [FAIL] {name} — {out}")
+                self.after(0, self._log, f"  [FAIL] {name}, {out}")
                 fail += 1
         label = "제거" if action == "uninstall" else "복구"
         self.after(0, self._log, f"{label} 완료: {success}개 성공, {fail}개 실패")
@@ -749,7 +749,7 @@ class App(ctk.CTk):
                 self.after(0, self._log, f"  [OK] {name} ({pkg})")
                 success += 1
             else:
-                self.after(0, self._log, f"  [FAIL] {name} — {out}")
+                self.after(0, self._log, f"  [FAIL] {name}, {out}")
                 fail += 1
         label = "비활성화" if action == "disable" else "복구"
         self.after(0, self._log, f"{label} 완료: {success}개 성공, {fail}개 실패")

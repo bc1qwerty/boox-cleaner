@@ -82,9 +82,9 @@ PACKAGES = {
 KEEP_PACKAGES = {
     "com.onyx": "Boox 런처/코어 (시스템 기능 포함, 제거 금지)",
     "com.onyx.android.onyxotaservice": "펌웨어 업데이트",
-    "com.onyx.kreader": "내장 리더 — com.onyx.content.database.ContentProvider 공급 (제거 시 부팅 크래시)",
-    "com.onyx.android.ksync": "KSync — cloudstorage/group/sync ContentProvider 공급 + 6개 서비스 바인딩",
-    "com.onyx.dict": "사전 — DictionaryProvider/OnyxNewWordProvider 공급 (책 단어 선택 시 호출)",
+    "com.onyx.kreader": "내장 리더, com.onyx.content.database.ContentProvider 공급 (제거 시 부팅 크래시)",
+    "com.onyx.android.ksync": "KSync, cloudstorage/group/sync ContentProvider 공급 + 6개 서비스 바인딩",
+    "com.onyx.dict": "사전, DictionaryProvider/OnyxNewWordProvider 공급 (책 단어 선택 시 호출)",
 }
 
 
