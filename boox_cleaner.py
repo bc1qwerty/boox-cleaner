@@ -18,10 +18,10 @@ if sys.platform == "win32":
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     sys.stderr.reconfigure(encoding="utf-8", errors="replace")
 
-# ADB 경로 (환경에 맞게 수정)
+# ADB lookup order: PATH, then ~/platform-tools (same as the GUI)
 ADB_PATHS = [
     "adb",
-    r"C:\Users\SEO\platform-tools\adb.exe",
+    os.path.expanduser(r"~\platform-tools\adb.exe"),
 ]
 
 # ── 제거 대상 패키지 ──────────────────────────────────────
